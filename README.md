@@ -170,7 +170,7 @@ O código-fonte é distribuído **pelo repositório GitHub da equipe**. Não é 
 Abra o **PowerShell** em uma pasta onde deseja guardar o projeto (por exemplo, `Documentos`) e execute:
 
 ```powershell
-git clone https://github.com/Adriel-Inacio/TrabalhoN2BackEnd.git CulturaPass_N3
+git clone https://github.com/Adriel-Inacio/TrabalhoN3BackEnd.git CulturaPass_N3
 cd CulturaPass_N3
 ```
 
